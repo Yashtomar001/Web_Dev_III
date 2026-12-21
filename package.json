@@ -1,0 +1,19 @@
+{
+  "name": "web-dev-iii",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express and MongoDB product inventory API",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^9.13.6"
+  }
+}
